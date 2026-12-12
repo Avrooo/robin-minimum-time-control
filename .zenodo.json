@@ -1,0 +1,11 @@
+{
+  "title": "Global minimum-time bilinear Robin boundary control of the heat equation under monotonicity and rate constraints: code and numerical results",
+  "creators": [
+    {"name": "Avro, Sakib Shahrear", "affiliation": "The University of Texas at El Paso"}
+  ],
+  "description": "Research software, synthetic numerical data, rational control schedules, residual-certificate results, and figure-generation scripts accompanying the AMO V2 manuscript on minimum-time bilinear Robin boundary control. Includes discrete greedy optimization, exhaustive enumeration, reduced-space SQP comparisons, mesh refinement, independent numerical replay, and interval-based continuum certification for two rate limits of one analytical initial-state family.",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "keywords": ["bilinear boundary control", "heat equation", "minimum-time control", "state constraints", "verified computation"],
+  "language": "eng"
+}

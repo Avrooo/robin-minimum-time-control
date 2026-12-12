@@ -1,0 +1,13 @@
+Package assembly checks (2026-12-12)
+R=1: exact knots valid, rate=0.9999999003216701, archived scalar margin=0.0127223949219
+R=3: exact knots valid, rate=1.420433972099773, archived scalar margin=0.0089695507976
+R=1 gap relative to rate lower bound (%): 0.738941046989
+PASS: file hashes, row counts, rational schedules, scalar certificate arithmetic. PDE enclosure itself not independently verified by this check.
+Running: -c from AMO07_discrete_global import enumerate_small; a,b,c=enumerate_small(); assert (a,b)==(210,84); print(a,b,c)
+210 84 [0.8, 0.8, 0.75, 0.7, 0.6499999999999999, 0.5999999999999999, 0.5499999999999998, 0.5, 0.5, 0.5, 0.5]
+Outputs: /mnt/data/robin-minimum-time-control/runs/smoke-20261212-215302-153977
+Running: generate_figures.py
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+Outputs: /mnt/data/robin-minimum-time-control/runs/figures-20261212-215304-526861
+Full interval rerun was not completed in this packaging turn; existing archived certificates and logs are included. The exact-schedule rerun entry point is provided for reproduction.

@@ -1,0 +1,7 @@
+DRAFT — use only after the release is archived and the DOI resolves.
+
+Data and code availability
+
+The Python source code, computational data, rationally encoded control schedules, residual-certificate results, and scripts for reproducing the figures and numerical experiments reported in this study are available in the GitHub repository at [GITHUB REPOSITORY URL] and in the corresponding archived release on Zenodo at [VERSION-SPECIFIC DOI URL]. All data used in this study were generated computationally from the mathematical models described in the manuscript; no external experimental datasets were used.
+
+Replace both placeholders with actual links. Cite the archived version in the bibliography if permitted by the journal. Do not claim independent validation or a broader set of certified examples than the release contains.

@@ -1,0 +1,9 @@
+Re-executed small enumeration: (210, 84, [0.8, 0.8, 0.75, 0.7, 0.6499999999999999, 0.5999999999999999, 0.5499999999999998, 0.5, 0.5, 0.5, 0.5])
+Re-executed SQP: counter 1.0 successful 6 max difference 8.881784197001252e-16
+Re-executed SQP: counter 3.0 successful 6 max difference 1.887379141862766e-15
+Re-executed SQP: flat 8.0 successful 6 max difference 2.9043434324194095e-13
+Archived schedule 1 T 107/400 recomputed max rate 0.999999900321670099 scalar margin 0.0127223949218587627
+Archived schedule 3 T 103/500 recomputed max rate 1.42043397209977282 scalar margin 0.00896955079760000285
+High precision root 0.195328063370571380808170161973
+R=1 upper gap percent 0.73894104698939955579
+R=3 upper gap percent 5.4636304062909567497

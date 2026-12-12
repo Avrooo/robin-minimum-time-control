@@ -1,0 +1,16 @@
+AMO09 continuum feasibility certificates (two-mode counterexample)
+
+Dependencies: Python 3, NumPy, SciPy, mpmath.
+Run from this folder:
+  OPENBLAS_NUM_THREADS=1 python AMO09_continuum_certificate.py --R 1 --eps .02 --modes 2048 --sub 32
+  OPENBLAS_NUM_THREADS=1 python AMO09_continuum_certificate.py --R 3 --eps .02 --modes 2048 --sub 32
+The AMO07 and AMO08 scripts are dependencies for candidate generation only.
+
+Exact initial condition: mu=pi/2; u0=1+2*cos(mu*x)/mu^3+cos(3*mu*x)/(27*mu^3).
+Exact endpoints: B1=17/(9*mu^2), B2=1/2. The schedule CSV defines B(t)=B1-(B1-B2)*d(t), where d is piecewise linear through the exact rational fraction knots. Extend by B2 after completion. Each certificate covers this rationally encoded control, not the unrounded floating-point candidate. Candidate construction reserves 1e-7 rate slack.
+
+The certificate uses exact Neumann heat evolutions with piecewise constant fluxes, enclosing their boundary traces by interval modal evolution and analytic omitted-mode tails. The maximum principle gives global sup-norm bounds for differences from the true Robin states u and p=-u_t. The certificate bounds p on all cells after an initial constant-coefficient wait, not just at time nodes. The initial wait is admissible by positivity of the homogeneous Robin heat semigroup for p0=-u0''. After completion, p is nonnegative throughout the slab by the parabolic maximum principle and remains so under constant B2.
+
+For the R=1 control the rate lower bound is B1-B2; for R=3 the unconstrained minimum time is the root of 2*exp(-mu^2*t)/mu^2-exp(-9*mu^2*t)/(9*mu^2)=1/2, bracketed by .195328 and .195330. The hold-rate maximum is below R=3 but exceeds R=1. No sampled replay is used as a proof of admissibility.
+
+Numerical certification is conditional on the stated exact model and the interval arithmetic/IEEE rounding implementation. It has not been independently verified with another interval package. The two cases share one analytical initial profile; no claim of certification of the other AMO08 profiles is made.

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software or its computational results, please cite the archived release."
+title: "Global minimum-time bilinear Robin boundary control of the heat equation under monotonicity and rate constraints: code and numerical results"
+type: software
+authors:
+  - family-names: Avro
+    given-names: Sakib Shahrear
+    affiliation: The University of Texas at El Paso
+version: "1.0.0"
+abstract: "Research software and computational results for the one-dimensional rate-constrained Robin boundary-control problem, including greedy discrete optimization, numerical replay and continuum residual certificates."
+keywords:
+  - bilinear boundary control
+  - heat equation
+  - minimum-time control
+  - verified computation
